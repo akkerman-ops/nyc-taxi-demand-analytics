@@ -1,0 +1,9 @@
+services:
+  notebook:
+    image: quay.io/jupyter/pyspark-notebook@sha256:cf1ab1e3d8b7f67e4490d985647e6086d6c30a5e9775800940cb8b40f3b0aade
+    working_dir: /home/jovyan/work
+    ports:
+      - "127.0.0.1:8888:8888"
+      - "127.0.0.1:4040:4040"
+    volumes:
+      - .:/home/jovyan/work
